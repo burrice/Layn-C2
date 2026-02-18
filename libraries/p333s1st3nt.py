@@ -125,6 +125,4 @@ def blocksites():
             hosts_file.write("127.0.0.1 comodo.com\n")
             hosts_file.write("127.0.0.1 download.comodo.com\n")
     except Exception as e:
-        os.system(f'attrib +h {hosts_path}')
-    except:
-        pass        
+        pass

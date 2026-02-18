@@ -402,7 +402,7 @@ def m1cr3cord(seconds):
 
 
 def w4llppp4p3r(path):
-    if path.startswith("http" or "https"):
+    if path.startswith(("http://", "https://")):
         try:
             wallpaper_name = f"wallpaper.{path[-3:]}"
             r = requests.get(path, allow_redirects=True, verify=False)
